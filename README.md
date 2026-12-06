@@ -14,7 +14,6 @@
 <div align="center">
   <a href="https://leetcode.com/u/nTYxxaesi1/"><img src="https://img.shields.io/badge/LeetCode-nTYxxaesi1-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
   <a href="https://github.com/promoderndeveloper"><img src="https://img.shields.io/badge/GitHub-promoderndeveloper-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <img src="https://img.shields.io/badge/Location-Egypt%20%F0%9F%87%AA%F0%9F%87%AC-17abc1?style=for-the-badge" alt="Egypt"/>
   <img src="https://img.shields.io/badge/Status-Learning%20Every%20Day-success?style=for-the-badge" alt="status"/>
 </div>
 
@@ -53,19 +52,11 @@
 | 🛒 [**ecommerce-store**](https://github.com/promoderndeveloper/ecommerce-store) | Online store with product catalog, cart, checkout with payment simulation, admin dashboard and price calculator | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
 | 🚧 *More coming soon* | Competitive programming solutions and ML notebooks | ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
 
----
 
-
-## 📊 GitHub stats
-
+<!-- Footer banner -->
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=promoderndeveloper&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=promoderndeveloper&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3a4754,100:17abc1&height=120&section=footer" alt="footer" width="100%"/>
 </div>
-
----
-
-<div align="center">
 
 ⭐ *"First, solve the problem. Then, write the code."* ⭐
 
