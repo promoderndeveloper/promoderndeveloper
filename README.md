@@ -53,10 +53,6 @@
 | 🚧 *More coming soon* | Competitive programming solutions and ML notebooks | ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
 
 
-<!-- Footer banner -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3a4754,100:17abc1&height=120&section=footer" alt="footer" width="100%"/>
-</div>
 
 ⭐ *"First, solve the problem. Then, write the code."* ⭐
 
