@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**promoderndeveloper/promoderndeveloper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Second-year Computer Science student 
+I enjoy problem solving and building things, and my goal is to become an **AI engineer**.
 
-Here are some ideas to get you started:
+## 🎯 What I'm working on now
+- 🏆 Preparing for **ICPC 2027** with my team (C++, data structures, algorithms)
+- 🤖 Learning machine learning with Andrew Ng's course
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+**Languages:** C++ · Python · JavaScript · PHP · SQL
+**Tools:** Git · GitHub · VS Code
+**Studying:** Data Structures · -machine learning-competive programming and problem solving
+
