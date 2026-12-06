@@ -55,28 +55,6 @@
 
 ---
 
-## 🗺️ My roadmap
-
-**Competitive programming**
-- [x] Start the ICPC study plan with my team
-- [ ] Finish NeetCode 150 (arrays, stacks, hashing and more)
-- [ ] Solve 100 problems on LeetCode / Codeforces
-- [ ] Upload my C++ solutions to GitHub
-
-**Web development**
-- [x] Build a full e-commerce website with PHP and MySQL
-- [x] Publish my first project on GitHub
-- [ ] Add login and quantity buttons to the store
-
-**AI / Machine Learning**
-- [ ] Finish Andrew Ng's Machine Learning course
-- [ ] Practice with NumPy, Pandas and Matplotlib
-- [ ] Build my first ML project
-
-**Game development**
-- [ ] Build Pong, Snake and Breakout with raylib (C++)
-
----
 
 ## 📊 GitHub stats
 
