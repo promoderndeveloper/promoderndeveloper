@@ -18,7 +18,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=promoderndeveloper&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true" alt="promoderndeveloper's GitHub stats" />
+  <img src="assets/github-stats.svg" alt="promoderndeveloper's GitHub stats" />
 </div>
 
 ---
