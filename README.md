@@ -17,6 +17,10 @@
   <img src="https://img.shields.io/badge/Status-Learning%20Every%20Day-success?style=for-the-badge" alt="status"/>
 </div>
 
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=promoderndeveloper&show_icons=true&include_all_commits=true&count_private=true&custom_title=promoderndeveloper%27s%20GitHub%20Stats&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=58A6FF&icon_color=58A6FF" alt="promoderndeveloper's GitHub stats" />
+</div>
+
 ---
 
 ## 👨‍💻 About me
