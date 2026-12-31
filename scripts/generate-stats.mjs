@@ -9,6 +9,7 @@ if (!token) {
 
 const to = new Date();
 const from = new Date(to.getTime() - 365 * 24 * 60 * 60 * 1000);
+const updatedDate = to.toISOString().slice(0, 10);
 const query = `
   query($login: String!, $from: DateTime!, $to: DateTime!, $after: String) {
     user(login: $login) {
@@ -87,14 +88,16 @@ const rows = metrics.map(([label, value], index) => {
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250" role="img" aria-labelledby="title description">
   <title id="title">${username}'s GitHub Stats</title>
-  <desc id="description">Public stars and GitHub contributions over the last year.</desc>
+  <desc id="description">Public stars and GitHub contributions over the last year. Updated ${updatedDate} UTC.</desc>
   <style>
     .title { fill: #79aaff; font: 600 21px system-ui, sans-serif; }
+    .updated { fill: #8b949e; font: 12px system-ui, sans-serif; }
     .label { fill: #2dd4bf; font: 600 15px system-ui, sans-serif; }
     .value { fill: #2dd4bf; font: 700 15px system-ui, sans-serif; }
   </style>
   <rect x="1" y="1" width="638" height="248" rx="8" fill="#191a27"/>
   <text x="32" y="46" class="title">${username}'s GitHub Stats</text>
+  <text x="608" y="46" text-anchor="end" class="updated">Updated ${updatedDate} UTC</text>
   ${rows}
   <circle cx="526" cy="135" r="52" fill="#202c43"/>
   <circle cx="526" cy="135" r="42" fill="#2dd4bf"/>
