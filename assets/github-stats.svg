@@ -13,10 +13,10 @@
   
     <circle cx="42" cy="88" r="8" fill="none" stroke="#c792ea" stroke-width="2"/>
     <text x="64" y="93" class="label">Total Stars Earned</text>
-    <text x="366" y="93" class="value">3</text>
+    <text x="366" y="93" class="value">4</text>
     <circle cx="42" cy="122" r="8" fill="none" stroke="#58a6ff" stroke-width="2"/>
     <text x="64" y="127" class="label">Total Commits</text>
-    <text x="366" y="127" class="value">20</text>
+    <text x="366" y="127" class="value">22</text>
     <circle cx="42" cy="156" r="8" fill="none" stroke="#58a6ff" stroke-width="2"/>
     <text x="64" y="161" class="label">Total PRs</text>
     <text x="366" y="161" class="value">1</text>
